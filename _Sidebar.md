@@ -2,6 +2,7 @@
 
 **Começar**
 - [[Instalação]]
+- [[Primeiros passos]]
 - [[Fazer backup]]
 - [[Backup automático]]
 
@@ -9,6 +10,7 @@
 - [[Restaurar]]
 - [[Migrar entre versões]]
 - [[Histórico e busca]]
+- [Planilha (Excel)](Planilha-Excel)
 - [[Configurações]]
 - [[Versão para o CMD]]
 

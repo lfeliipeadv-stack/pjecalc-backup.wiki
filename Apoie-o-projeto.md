@@ -10,7 +10,16 @@ Se o programa economizou o seu tempo, você pode apoiar o desenvolvimento com um
 
 No app do banco: **Pix → Pagar com chave** (cole a chave) ou leia o QR Code. O nome do recebedor aparece antes de você confirmar.
 
-A chave e o QR Code também ficam no programa, em **⚙ → Apoie este projeto**, com os botões **Copiar chave PIX** e **Copiar "Pix Copia e Cola"**, e na [[Versão para o CMD]], em Configurações → Sobre e apoie este projeto.
+## No programa
+
+A chave e o QR Code também ficam em **⚙ → Apoie este projeto**, ou no link **❤ Apoiar** do rodapé:
+
+<img src="https://raw.githubusercontent.com/wiki/lfeliipeadv-stack/pjecalc-backup/images/config-apoie.png" alt="Cartão Apoie este projeto no programa" width="760">
+
+- **Copiar chave PIX**: copia a chave aleatória, para colar em **Pix → Pagar com chave**.
+- **Copiar "Pix Copia e Cola"**: copia o código completo, para colar em **Pix Copia e Cola**.
+
+Na [[Versão para o CMD]], o mesmo fica em **Configurações → Sobre e apoie este projeto**.
 
 ## Outras formas de ajudar
 
