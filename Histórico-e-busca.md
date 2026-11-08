@@ -9,8 +9,8 @@ A aba **Histórico** lista tudo o que foi feito na pasta de backups, do mais rec
 | Tipo | O que é |
 |---|---|
 | **Backup** | Um backup feito pela tela, pelo CMD ou pelo [[Backup automático]] |
-| **Migração entre versões** | Uma [[migração|Migrar entre versões]], com a cópia do banco de destino |
-| **Restauração de .PJC** / **Restauração do banco** | A cópia de segurança feita antes de uma [[restauração|Restaurar]] |
+| **Migração entre versões** | Uma [migração](Migrar-entre-versões), com a cópia do banco de destino |
+| **Restauração de .PJC** / **Restauração do banco** | A cópia de segurança feita antes de uma [restauração](Restaurar) |
 
 Cada item mostra a data e a hora, as versões, a quantidade de cálculos, quantos foram conferidos, se o banco foi copiado e a pasta. A bolinha fica verde quando a operação terminou sem falhas e amarela quando houve alguma (a quantidade aparece no texto, por exemplo "1 falha(s)").
 
