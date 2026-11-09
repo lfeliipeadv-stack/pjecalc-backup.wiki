@@ -35,7 +35,7 @@ Exemplo com o tema **Escuro** e a paleta **Esmeralda**:
 - **Limpeza de backups antigos**: "Manter só os últimos 5, 10, 20 ou 30 backups" ou "Apagar backups com mais de 3, 6 ou 12 meses".
   - Ao terminar um backup, o programa mostra quais backups sairiam e **pergunta antes** (veja [Limpar backups antigos](Histórico-e-busca#limpar-backups-antigos)).
   - Eles vão para a **Lixeira**. Em pendrive ou rede, onde não há Lixeira, o programa avisa que seriam apagados de vez.
-  - O backup mais recente sem falhas **nunca** é apagado, e as cópias de segurança de restaurações e migrações não entram na limpeza.
+  - O backup mais recente sem falhas **nunca** é apagado, e as cópias de segurança de restaurações, migrações e mudanças na numeração não entram na limpeza.
 
 ## Backup automático
 
@@ -60,7 +60,7 @@ Dias, horário e limpeza automática. Explicado em detalhes em [[Backup automát
 | Enter | Avançar / Concluir a etapa |
 | Esc | Voltar uma etapa (ou limpar a busca) |
 | Ctrl + F | Ir para o filtro ou para a busca da tela atual |
-| Ctrl + 1 a 4 | Backup, Restaurar, Migrar, Histórico |
+| Ctrl + 1 a 5 | Backup, Restaurar, Migrar, Histórico, Numeração |
 | Ctrl + , | Configurações |
 | F1 | Ajuda (a seção "Como usar" da página do projeto) |
 

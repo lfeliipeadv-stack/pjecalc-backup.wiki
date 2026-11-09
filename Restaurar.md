@@ -46,7 +46,7 @@ Confira a lista e clique em **Concluir ✓**. Aparece um aviso pedindo para salv
 
 O programa guarda a cópia do banco de destino, liga o PJe-Calc em segundo plano e importa os arquivos um a um, como se fosse pela tela do PJe-Calc. Cada linha mostra o arquivo e o número que ele recebeu, por exemplo **"→ cálculo nº 193"**.
 
-Cada arquivo importado vira um **cálculo novo, com número novo**. O PJe-Calc não preserva o número original.
+Cada arquivo importado vira um **cálculo novo, com número novo**. O PJe-Calc não preserva o número original. Na imagem, o número saltou para o 193 porque aquela versão ainda reservava 32 números de cada vez; a aba [[Numeração|Numeração dos cálculos]] corrige isso e pode pôr os números em ordem.
 
 ### Como os duplicados são detectados
 

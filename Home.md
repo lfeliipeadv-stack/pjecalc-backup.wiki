@@ -1,6 +1,6 @@
 # PJe-Calc Backup
 
-Programa gratuito para Windows que faz **backup, restauração e migração dos cálculos do PJe-Calc Cidadão**, em todas as versões instaladas no computador.
+Programa gratuito para Windows que faz **backup, restauração e migração dos cálculos do PJe-Calc Cidadão**, em todas as versões instaladas no computador, e ainda **arruma a numeração** dos cálculos.
 
 <p align="center"><img src="https://raw.githubusercontent.com/lfeliipeadv-stack/pjecalc-backup/main/docs/demonstracao.gif" alt="Demonstração do PJe-Calc Backup" width="720"></p>
 
@@ -23,8 +23,12 @@ Programa gratuito para Windows que faz **backup, restauração e migração dos 
 <td width="50%"><a href="Restaurar"><img src="https://raw.githubusercontent.com/wiki/lfeliipeadv-stack/pjecalc-backup/images/restaurar-3-destino.png" alt="Restaurar"></a><br><b><a href="Restaurar">Restaurar</a></b><br>Traz de volta cálculos ou o banco completo, sem duplicar o que já existe.</td>
 </tr>
 <tr>
-<td><a href="Migrar-entre-versões"><img src="https://raw.githubusercontent.com/wiki/lfeliipeadv-stack/pjecalc-backup/images/migrar-3-concluida.png" alt="Migrar entre versões"></a><br><b><a href="Migrar-entre-versões">Migrar entre versões</a></b><br>Leva os cálculos de uma versão do PJe-Calc para outra, por exemplo da 2.14 para a 2.16.</td>
+<td><a href="Migrar-entre-versões"><img src="https://raw.githubusercontent.com/wiki/lfeliipeadv-stack/pjecalc-backup/images/migrar-3-concluida.png" alt="Migrar entre versões"></a><br><b><a href="Migrar-entre-versões">Migrar entre versões</a></b><br>Leva os cálculos de uma versão do PJe-Calc para outra, sem duplicar os que já existem lá.</td>
 <td><a href="Histórico-e-busca"><img src="https://raw.githubusercontent.com/wiki/lfeliipeadv-stack/pjecalc-backup/images/historico-busca.png" alt="Histórico e busca"></a><br><b><a href="Histórico-e-busca">Histórico e busca</a></b><br>Lista todos os backups e acha um cálculo dentro deles pelo nome ou pelo processo.</td>
+</tr>
+<tr>
+<td><a href="Numeração-dos-cálculos"><img src="https://raw.githubusercontent.com/wiki/lfeliipeadv-stack/pjecalc-backup/images/numeracao-sequencia.png" alt="Numeração dos cálculos"></a><br><b><a href="Numeração-dos-cálculos">Numeração dos cálculos</a></b><br>Para a numeração não pular mais e coloca os cálculos em sequência (1, 2, 3…), com opção de desfazer.</td>
+<td><a href="Versão-para-o-CMD"><img src="https://raw.githubusercontent.com/wiki/lfeliipeadv-stack/pjecalc-backup/images/cmd-backup-automatico.png" alt="Versão para o CMD"></a><br><b><a href="Versão-para-o-CMD">Versão para o CMD</a></b><br>As mesmas funções em menus no terminal, e um modo automático para o backup agendado.</td>
 </tr>
 </table>
 
@@ -38,6 +42,7 @@ Programa gratuito para Windows que faz **backup, restauração e migração dos 
 | [[Restaurar]] | Restaurar cálculos (.PJC) ou o banco completo, sem duplicar |
 | [[Migrar entre versões]] | Levar os cálculos de uma versão do PJe-Calc para outra |
 | [[Histórico e busca]] | Lista de backups, busca de um cálculo e limpeza dos antigos |
+| [Numeração dos cálculos](Numeração-dos-cálculos) | Aba Numeração: reserva de números e mudança do número dos cálculos |
 | [Planilha (Excel)](Planilha-Excel) | Lista de todos os cálculos num arquivo `.xlsx` |
 | [[Backup automático]] | Agendamento no Windows e avisos quando algo falha |
 | [[Configurações]] | Temas, 33 cores, avisos, lembrete, limpeza e atalhos de teclado |

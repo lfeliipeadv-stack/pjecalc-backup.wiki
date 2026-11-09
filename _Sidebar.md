@@ -18,6 +18,9 @@
 - [[Perguntas frequentes]]
 - [[Como funciona]]
 
+**Numeração**
+- [[Numeração dos cálculos]]
+
 **[[❤️ Apoie o projeto|Apoie o projeto]]**
 
 ---

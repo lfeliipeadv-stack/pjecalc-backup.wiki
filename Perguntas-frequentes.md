@@ -20,6 +20,10 @@
 - [Posso desfazer uma restauração ou uma migração?](#posso-desfazer-uma-restauração-ou-uma-migração)
 - [Na migração, todos os cálculos vieram desmarcados](#na-migração-todos-os-cálculos-vieram-desmarcados)
 
+**Numeração dos cálculos**
+- [A numeração dos cálculos pulou (1, 2, 33…)](#a-numeração-dos-cálculos-pulou-1-2-33)
+- [Dá para mudar o número de um cálculo?](#dá-para-mudar-o-número-de-um-cálculo)
+
 **Privacidade e suporte**
 - [Meus dados vão para a internet?](#meus-dados-vão-para-a-internet)
 - [Os backups têm dados sensíveis?](#os-backups-têm-dados-sensíveis)
@@ -49,7 +53,7 @@ Salve o que estiver editando. Se o PJe-Calc estiver aberto, o programa o **fecha
 
 ### Como sei que o backup deu certo?
 
-No fim de cada backup aparece a **conferência**: o programa abre cada `.PJC` gerado e compara com a lista tirada do banco, por exemplo **"19 de 19 conferidos"**. A cópia do banco também é aberta para provar que está íntegra.
+No fim de cada backup aparece a **conferência**: o programa abre cada `.PJC` gerado e compara com a lista tirada do banco, por exemplo **"21 de 21 conferidos"**. A cópia do banco também é aberta para provar que está íntegra.
 
 <img src="https://raw.githubusercontent.com/wiki/lfeliipeadv-stack/pjecalc-backup/images/backup-4-concluido.png" alt="Conferência no final do backup" width="640">
 
@@ -57,7 +61,7 @@ Depois, no [[Histórico|Histórico e busca]], a bolinha ao lado de cada backup f
 
 ### O backup rápido pode deixar passar uma alteração?
 
-Ele compara o contador de versão que o próprio PJe-Calc atualiza a cada gravação, no cálculo e em todas as partes ligadas a ele. Se quiser exportar tudo de novo mesmo assim, desmarque **Backup rápido** na etapa Destino ou use `--completo` na [[Versão para o CMD]]. O **banco completo** é sempre copiado, em qualquer caso.
+Ele compara o contador de versão que o próprio PJe-Calc atualiza a cada gravação, no cálculo e em todas as partes ligadas a ele, e confere se o arquivo do backup anterior é mesmo daquele cálculo antes de reaproveitá-lo. Se quiser exportar tudo de novo mesmo assim, desmarque **Backup rápido** na etapa Destino ou use `--completo` na [[Versão para o CMD]]. O **banco completo** é sempre copiado, em qualquer caso.
 
 ### Onde ficam os backups?
 
@@ -73,7 +77,7 @@ Em **⚙ → Backup automático**, a linha de estado mostra "Ligado", o próximo
 
 ### Restaurei e o cálculo ficou com outro número
 
-É o normal do PJe-Calc: cada `.PJC` importado vira um cálculo **novo**, com número novo.
+É o normal do PJe-Calc: cada `.PJC` importado vira um cálculo **novo**, com número novo. Para pôr os números em ordem depois, use a aba [[Numeração|Numeração dos cálculos]].
 
 ### Como evito cálculos duplicados?
 
@@ -86,6 +90,14 @@ Sim. Antes de importar qualquer coisa, o programa guarda uma cópia do banco de 
 ### Na migração, todos os cálculos vieram desmarcados
 
 Quer dizer que todos já existem na versão de destino, provavelmente de uma migração anterior. Cada um mostra o número que tem no destino, em "Já existe no destino (nº X)". Se quiser levar de novo, marque à mão.
+
+### A numeração dos cálculos pulou (1, 2, 33…)
+
+Não é defeito nos cálculos. O banco do PJe-Calc reserva os números de 32 em 32, e quando o PJe-Calc fecha de forma anormal (queda de energia, computador desligado com ele aberto) os números reservados se perdem. A aba [[Numeração|Numeração dos cálculos]] faz o PJe-Calc reservar 1 número por vez, para isso não acontecer de novo, e pode colocar os cálculos em sequência.
+
+### Dá para mudar o número de um cálculo?
+
+Pelo PJe-Calc, não. A aba [[Numeração|Numeração dos cálculos]] do PJe-Calc Backup muda o número direto no banco, com cópia de segurança, conferência e opção de desfazer. Isso não é uma função oficial do PJe-Calc.
 
 ### Meus dados vão para a internet?
 

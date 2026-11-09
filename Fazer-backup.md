@@ -2,7 +2,7 @@
 
 O backup é feito em **4 etapas**: Versões, Cálculos, Destino e Backup. Os botões **Voltar** e **Avançar** ficam embaixo; pelo teclado, **Enter** avança e **Esc** volta.
 
-Na maioria das vezes basta clicar em **Avançar** três vezes e depois em **Concluir**: o programa já vem com tudo marcado.
+Na maioria das vezes basta clicar em **Avançar** duas vezes e depois em **Concluir**: o programa já vem com tudo marcado.
 
 ## Etapa 1: Versões
 
@@ -70,7 +70,7 @@ Para cada versão, o programa:
 
 <img src="https://raw.githubusercontent.com/wiki/lfeliipeadv-stack/pjecalc-backup/images/backup-4-concluido.png" alt="Backup concluído com conferência" width="760">
 
-No final aparece o resumo, por exemplo **"19 cálculo(s) exportado(s) (19 de 19 conferidos), 2 banco(s) copiado(s)"**. A **conferência** abre cada `.PJC` gerado e compara com a lista tirada do banco. Se algo falhar, a linha fica em vermelho e o resumo avisa.
+No final aparece o resumo, por exemplo **"21 cálculo(s) exportado(s) (21 de 21 conferidos), 2 banco(s) copiado(s)"**. A **conferência** abre cada `.PJC` gerado e compara com a lista tirada do banco. Se algo falhar, a linha fica em vermelho e o resumo avisa.
 
 - **Abrir a pasta**: mostra o backup no Explorador.
 - **Novo backup**: volta para a etapa 1.
@@ -86,6 +86,7 @@ O backup rápido vem ligado. O programa tira uma "impressão digital" de cada c�
 - O que **não mudou** desde o backup anterior é **copiado** de lá, o que é instantâneo.
 - Só o que é **novo ou foi alterado** é exportado.
 - Se não houver nada novo, o PJe-Calc **nem é aberto**, como na imagem acima.
+- Antes de copiar um arquivo do backup anterior, o programa confere se ele é mesmo daquele cálculo (reclamante, processo e datas). Assim, um número que mudou de dono, depois de uma [mudança na numeração](Numeração-dos-cálculos) ou de restaurar um banco antigo, não leva o arquivo errado.
 
 Cada pasta de backup continua **completa**, e o banco inteiro é sempre copiado. Num teste com 9 cálculos, o segundo backup levou **9 segundos** em vez de 2 minutos e 19 segundos.
 

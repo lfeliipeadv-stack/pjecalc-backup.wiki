@@ -11,7 +11,9 @@ Serve para quando você instala uma **versão nova do PJe-Calc** e quer levar os
 - **Levar os cálculos de**: a versão antiga (origem).
 - **Para**: a versão nova (destino).
 
-A frase embaixo confirma a direção: "Os cálculos escolhidos do PJe-Calc 2.14.0 serão levados para o PJe-Calc 2.16.0". A origem **não é alterada**.
+A frase embaixo confirma a direção. A origem **não é alterada**.
+
+> Nas fotos desta página, os cálculos vão da 2.16.0 para a 2.14.0: no exemplo, a 2.16.0 tinha dois cálculos que ainda não existiam na outra versão. No dia a dia, o mais comum é o contrário, da versão antiga para a nova.
 
 ## Etapa 2: Cálculos
 
@@ -19,10 +21,10 @@ A frase embaixo confirma a direção: "Os cálculos escolhidos do PJe-Calc 2.14.
 
 A lista mostra os cálculos da versão de origem, lidos direto do banco. O programa compara cada um com os cálculos do destino:
 
-- os que **já existem no destino** ganham a etiqueta **"Já existe no destino (nº 43)"** e vêm **desmarcados**, para não duplicar;
+- os que **já existem no destino** ganham a etiqueta **"Já existe no destino (nº 193)"**, com o número que eles têm lá, e vêm **desmarcados**, para não duplicar;
 - os outros vêm marcados.
 
-Na imagem, todos os cálculos da 2.14.0 já tinham sido levados para a 2.16.0, por isso aparecem desmarcados. Numa primeira migração, a lista vem toda marcada.
+Na imagem, 10 dos 12 cálculos já existiam no destino e vieram desmarcados; os 2 que faltavam vieram marcados. Numa primeira migração, a lista vem toda marcada.
 
 Também há o **filtro** por nome, número ou processo e os botões **Marcar todos / Desmarcar todos**.
 
@@ -37,7 +39,7 @@ Ao clicar em **Concluir ✓**, aparece o aviso para salvar e fechar o PJe-Calc:
 A migração tem duas partes, e a tela mostra cada uma:
 
 1. **Exportar** os cálculos escolhidos da origem, com o PJe-Calc antigo ligado em segundo plano.
-2. **Importar** no destino: antes, o programa guarda uma **cópia do banco de destino**; depois liga o PJe-Calc novo em segundo plano e importa os arquivos um a um. Cada linha mostra o número que o cálculo ganhou no destino, por exemplo **"→ cálculo nº 43"**.
+2. **Importar** no destino: antes, o programa guarda uma **cópia do banco de destino**; depois liga o PJe-Calc de destino em segundo plano e importa os arquivos um a um. Cada linha mostra o número que o cálculo ganhou no destino, por exemplo **"→ cálculo nº 194"**.
 
 No final, o PJe-Calc é reaberto se estava aberto antes.
 
@@ -57,6 +59,7 @@ Para desfazer, use o botão **Restaurar banco** dessa migração no [[Histórico
 
 ## Dicas
 
-- Os cálculos migrados ganham **números novos** na versão de destino.
+- Os cálculos migrados ganham **números novos** na versão de destino. Para deixá-los em ordem (1, 2, 3…), use a aba [[Numeração|Numeração dos cálculos]].
+- Uma versão nova do PJe-Calc vem reservando 32 números de cada vez, o que faz a numeração pular. Depois da migração, o programa avisa no topo da janela e a aba Numeração corrige com um clique.
 - Dá para migrar aos poucos: o que já foi levado aparece como "Já existe no destino" nas próximas vezes.
 - Faça um [[backup|Fazer backup]] das duas versões antes de uma migração grande. Não é obrigatório, mas é uma boa prática.

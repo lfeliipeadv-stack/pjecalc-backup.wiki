@@ -21,6 +21,7 @@ Dê dois cliques em **`backup-calculos.bat`**. Aparece o menu principal:
 | 7 | Planilha dos cálculos (Excel) | [Planilha (Excel)](Planilha-Excel) |
 | 8 | Limpar backups antigos | [Limpeza](Histórico-e-busca#limpar-backups-antigos) |
 | 9 | Configurações | Backup automático, atualização, pasta dos backups e "Sobre e apoie" |
+| N | Numeração | Faz o PJe-Calc reservar 1 número por vez, para a numeração não pular. Veja [Numeração dos cálculos](Numeração-dos-cálculos) |
 | 0 | Sair | |
 
 As listas funcionam como na tela, com caixas para marcar. Exemplo da etapa de versões do backup:
@@ -37,7 +38,7 @@ As listas funcionam como na tela, com caixas para marcar. Exemplo da etapa de ve
 | A | Marcar ou desmarcar todos |
 | PgUp / PgDn | Rolar listas longas |
 | Esc | Voltar |
-| 0 a 9 | Ir direto à opção |
+| 0 a 9, N | Ir direto à opção |
 
 ## Arrastar e soltar
 

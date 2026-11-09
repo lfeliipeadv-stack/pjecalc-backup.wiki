@@ -12,7 +12,7 @@ O programa procura nas unidades do computador pastas com a estrutura do PJe-Calc
 
 ## Ler os cálculos sem abrir o PJe-Calc
 
-Uma **cópia temporária** do banco é aberta com o **Java e o H2 que já vêm no PJe-Calc**. O banco original nunca é alterado. A consulta exporta para CSV: número, partes, processo, datas e situação de cada cálculo. É assim que funcionam a lista de cálculos, a planilha, a conferência e a detecção de duplicados.
+Uma **cópia temporária** do banco é aberta com o **Java e o H2 que já vêm no PJe-Calc**. Para ler, o banco original nunca é aberto nem alterado. A consulta exporta para CSV: número, partes, processo, datas e situação de cada cálculo. É assim que funcionam a lista de cálculos, a planilha, a conferência e a detecção de duplicados.
 
 ## Fechar o PJe-Calc com segurança
 
@@ -38,7 +38,18 @@ O PJe-Calc mantém um contador de versão (`IIDVERSAO`) que aumenta a cada grava
 - a versão e o código de liquidação do próprio cálculo (`TBCALCULO`);
 - a quantidade de linhas e a soma das versões em **todas as tabelas ligadas a ele**: verbas, histórico salarial, FGTS, INSS, faltas, férias etc. A lista é descoberta automaticamente no banco.
 
-O resultado vira um código (SHA-1). Se o código for igual ao do backup anterior, o `.PJC` é copiado de lá; se não, o cálculo é exportado. Os códigos ficam no `backup.json` de cada backup.
+O resultado vira um código (SHA-1). Se o código for igual ao do backup anterior e o `.PJC` guardado lá for do mesmo cálculo (mesmo número, reclamante, reclamado, processo e datas), o arquivo é copiado de lá; se não, o cálculo é exportado. Os códigos ficam no `backup.json` de cada backup.
+
+## Numeração dos cálculos
+
+O número do cálculo é a chave `IIDCALCULO` da tabela `TBCALCULO`, gerada pela sequência `SQCALCULO` do H2. O PJe-Calc cria essa sequência com `CACHE 32`: o H2 reserva 32 números de uma vez e só grava o valor real quando o banco fecha direito. Num fechamento anormal, o que estava reservado se perde, e a numeração pula de 32 em 32.
+
+- **Reserva de 1 número:** o H2 1.3 não muda o `CACHE` de uma sequência existente, então ela é recriada com `CACHE 1`, começando no maior número existente + 1.
+- **Mudar o número:** as colunas que guardam o número do cálculo são lidas do próprio banco (chaves estrangeiras que apontam para `TBCALCULO` e colunas `IIDCALCULO` das outras tabelas). Primeiro todos os números que mudam vão para valores temporários negativos, depois para os definitivos; assim trocas como 5 ↔ 7 nunca colidem.
+- **Segurança:** o banco é copiado para a pasta de backups e conferido byte a byte; a mudança roda numa cópia; a cópia é conferida (mesma quantidade de registros por tabela e por cálculo, nenhum registro solto, contador certo) e só então substitui o original, que também é lido de novo.
+- **Versões conferidas:** o código de validação do cálculo (`calcularHashCodeDaLiquidacao` e `calcularHashCodeExpandidoDoCalculo`) não usa o número do cálculo no PJe-Calc 2.13.0, 2.14.0 e 2.16.0. Em outras versões, a mudança de número fica bloqueada.
+
+Detalhes de uso: [[Numeração dos cálculos]].
 
 ## Restauração do banco
 

@@ -11,6 +11,7 @@ A aba **Histórico** lista tudo o que foi feito na pasta de backups, do mais rec
 | **Backup** | Um backup feito pela tela, pelo CMD ou pelo [[Backup automático]] |
 | **Migração entre versões** | Uma [migração](Migrar-entre-versões), com a cópia do banco de destino |
 | **Restauração de .PJC** / **Restauração do banco** | A cópia de segurança feita antes de uma [restauração](Restaurar) |
+| **Mudança na numeração** | A cópia do banco feita pela aba [Numeração](Numeração-dos-cálculos) antes de mudar a numeração |
 
 Cada item mostra a data e a hora, as versões, a quantidade de cálculos, quantos foram conferidos, se o banco foi copiado e a pasta. A bolinha fica verde quando a operação terminou sem falhas e amarela quando houve alguma (a quantidade aparece no texto, por exemplo "1 falha(s)").
 
@@ -18,7 +19,7 @@ Os botões de cada item:
 
 - **Abrir pasta**: abre a pasta no Explorador.
 - **Restaurar .PJC**: abre a aba [[Restaurar]] já com os arquivos daquele backup.
-- **Restaurar banco**: abre a restauração do banco completo daquele backup. Nas cópias "antes da restauração" e nas migrações, é o jeito de **desfazer**.
+- **Restaurar banco**: abre a restauração do banco completo daquele backup. Nas cópias "antes da restauração", nas migrações e nas mudanças de numeração, é o jeito de **desfazer**.
 
 **Atualizar** relê a pasta. Backups feitos por versões antigas do programa também aparecem.
 
@@ -48,5 +49,5 @@ O botão **Limpar antigos…** aplica a regra de limpeza escolhida em [[Configur
 
 - Os backups vão para a **Lixeira** do Windows, de onde dá para recuperar.
 - O backup mais recente sem falhas **nunca** é apagado.
-- As cópias de segurança de restaurações e migrações **não entram** na limpeza.
+- As cópias de segurança de restaurações, migrações e mudanças de numeração **não entram** na limpeza.
 - Em pendrive ou pasta de rede, onde não há Lixeira, o programa avisa que os backups seriam apagados de vez.
