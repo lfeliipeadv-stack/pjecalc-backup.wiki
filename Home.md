@@ -49,6 +49,7 @@ Programa gratuito para Windows que faz **backup, restauração e migração dos 
 | [[Versão para o CMD]] | Menus no terminal e modo automático (parâmetros) |
 | [[Perguntas frequentes]] | Problemas comuns e como resolver |
 | [[Como funciona]] | O que o programa faz por dentro, em detalhes |
+| [[Histórico de versões]] | O que mudou em cada versão do programa |
 | [[Apoie o projeto]] | Como ajudar o projeto a continuar |
 
 ## Por que existe

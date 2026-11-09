@@ -17,6 +17,7 @@
 **Ajuda**
 - [[Perguntas frequentes]]
 - [[Como funciona]]
+- [[Histórico de versões]]
 
 **Numeração**
 - [[Numeração dos cálculos]]
