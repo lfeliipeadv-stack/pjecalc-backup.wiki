@@ -28,6 +28,7 @@
 - [Meus dados vão para a internet?](#meus-dados-vão-para-a-internet)
 - [Os backups têm dados sensíveis?](#os-backups-têm-dados-sensíveis)
 - [Encontrei um problema. Como relato?](#encontrei-um-problema-como-relato)
+- [O que o programa ainda não faz ou não garante?](#o-que-o-programa-ainda-não-faz-ou-não-garante)
 
 ---
 
@@ -41,7 +42,7 @@ Na etapa **Versões** do backup, clique em **Adicionar pasta…** e indique a pa
 
 ### Uma versão aparece como "Sem cálculos"
 
-Ela ainda não tem banco de dados. Abra essa versão **uma vez pelo atalho oficial** do PJe-Calc e feche; na primeira abertura, ele cria o banco.
+Ela ainda não tem banco de dados. Se você acabou de instalar essa versão pelo instalador do TRT8, o programa prepara a primeira abertura sozinho na hora da migração (veja [[Migrar entre versões]]). Se mesmo assim ela continuar "Sem cálculos", abra essa versão **uma vez pelo atalho oficial** do PJe-Calc e feche; na primeira abertura, ele cria o banco.
 
 ### Apareceu "É preciso ter o Microsoft Edge ou o Google Chrome"
 
@@ -101,7 +102,12 @@ Pelo PJe-Calc, não. A aba [[Numeração|Numeração dos cálculos]] do PJe-Calc
 
 ### Meus dados vão para a internet?
 
-Não. Tudo roda **somente no seu computador**. A única consulta à internet é a verificação de versão nova no GitHub, que pode ser desligada, e o download da versão nova, quando você clica em "Atualizar agora".
+Não. Tudo roda **somente no seu computador**. As únicas consultas à internet, que podem ser desligadas em **⚙ → Atualizações**, são:
+
+- a verificação de versão nova do PJe-Calc Backup, na página do projeto no GitHub;
+- o aviso de versão nova do PJe-Calc, na página de instalação do site do TRT da 8ª Região.
+
+Downloads só acontecem quando você clica em **Atualizar agora** ou em **Baixar e instalar**. Em nenhum caso algum dado seu é enviado.
 
 ### Os backups têm dados sensíveis?
 
@@ -109,4 +115,23 @@ Sim. Os `.PJC`, o banco e a planilha têm nomes, CPF e outros dados das partes. 
 
 ### Encontrei um problema. Como relato?
 
-Abra uma [issue](https://github.com/lfeliipeadv-stack/pjecalc-backup/issues) dizendo a versão do PJe-Calc, a do PJe-Calc Backup (aparece no rodapé) e a do Windows, e o que aconteceu. Se colar o `relatorio.txt`, **apague os nomes das partes antes**.
+Clique em **Relatar um problema**, no rodapé do programa:
+
+<img src="https://raw.githubusercontent.com/wiki/lfeliipeadv-stack/pjecalc-backup/images/relatar-problema.png" alt="Tela Relatar um problema" width="760">
+
+1. Conte o que aconteceu no campo de cima.
+2. Embaixo, o programa já preenche as **informações técnicas**: versão do programa e do Windows, versões do PJe-Calc encontradas e as últimas operações. Os **nomes das partes, os números de processo e os CPFs são trocados** por `[nome]`, `[processo]` e `[CPF]`. Dá para apagar o que não quiser mandar.
+3. Escolha por onde enviar:
+   - **Enviar por e-mail…** abre o seu programa de e-mail com a mensagem pronta para **pjecalcbkp@gmail.com**;
+   - **Enviar pelo GitHub…** abre uma *issue* pública já preenchida (precisa de conta no GitHub);
+   - **Copiar o texto** copia tudo, para colar onde preferir.
+
+Nada é enviado sozinho: você confere a mensagem antes de mandar. Se for colar um `relatorio.txt` à mão, **apague os nomes das partes antes**.
+
+### O que o programa ainda não faz ou não garante?
+
+- **Versões do PJe-Calc:** foi testado na 2.13.0, na 2.14.0 e na 2.16.0. O passo automático da primeira abertura de uma versão recém-instalada foi conferido só na 2.16.0; numa versão diferente, o programa não mexe e pede para abrir a versão uma vez pelo atalho oficial.
+- **Aviso de versão nova do PJe-Calc:** depende do formato da página de instalação no site do TRT8. Se o site mudar, o aviso deixa de aparecer até o programa ser atualizado. O download é conferido pelo código MD5 que o próprio TRT8 publica, que mostra que o arquivo chegou igual ao da página.
+- **Espaço em disco:** a conta é uma estimativa com folga; o backup costuma ocupar menos.
+- **Mudar o número dos cálculos:** não é uma função oficial do PJe-Calc. Só é liberada nas versões conferidas, sempre com cópia de segurança e opção de desfazer. Veja [[Numeração dos cálculos]].
+- **Senha nos backups:** os backups ainda não têm senha. Guarde-os num lugar seguro.

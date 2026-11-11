@@ -47,7 +47,7 @@ As listas funcionam como na tela, com caixas para marcar. Exemplo da etapa de ve
 
 ## Modo automático (sem perguntas)
 
-Com parâmetros, a versão para o CMD roda do começo ao fim sem perguntar nada. Exemplo de um backup rápido:
+Com parâmetros, a versão para o CMD roda do começo ao fim sem perguntar nada. Antes de começar, ela também confere se há espaço livre no destino. Exemplo de um backup rápido:
 
 ```
 PJeCalcBackup-Console.exe --backup --rapido

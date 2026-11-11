@@ -4,6 +4,19 @@ O que mudou em cada versão do PJe-Calc Backup. Só a versão mais recente fica 
 
 > Use sempre a versão mais recente. O programa avisa quando sai uma nova e atualiza com um clique (veja [Instalação → Atualizar](Instalação#atualizar)).
 
+## 1.5.1 (10/11/2026)
+
+- **Logo novo**: um cofre azul-marinho cuja maçaneta é o sinal de igual, em âmbar. Aparece no ícone do programa, no cabeçalho e no site. Num cabeçalho escuro, o cofre aparece na versão de fundo branco.
+- Nada mudou no funcionamento.
+
+## 1.5.0 (10/11/2026)
+
+- **Aviso de versão nova do PJe-Calc**: ao abrir, o programa consulta a página de instalação do PJe-Calc no site do TRT da 8ª Região. Se houver versão mais nova que as instaladas, a faixa oferece **Baixar e instalar**: o instalador oficial vem do site do TRT8 e é conferido pelo código MD5 publicado lá. Veja [Instalação → Versão nova do PJe-Calc](Instalação#versão-nova-do-pje-calc).
+- **Levar os cálculos para a versão nova**: quando a versão mais nova instalada ainda não tem cálculos, uma faixa abre a aba Migrar já preenchida. Não é mais preciso abrir o PJe-Calc novo uma vez antes de migrar: o programa faz sozinho o passo da primeira abertura.
+- **Espaço em disco**: antes do backup, o programa confere se há espaço livre no destino (também em pendrive e rede) e avisa antes de começar. Vale também para a versão para o CMD e para o backup automático.
+- **Relatar um problema**: novo link no rodapé. Monta as informações técnicas sem os nomes das partes, os números de processo e os CPFs, e abre o e-mail (pjecalcbkp@gmail.com) ou o GitHub com a mensagem pronta. Veja [Perguntas frequentes](Perguntas-frequentes#encontrei-um-problema-como-relato).
+- **Sobre, licença e apoio** saíram das Configurações e viraram uma aba aberta pelo rodapé. O texto do Sobre foi reescrito.
+
 ## 1.4.0 (09/11/2026)
 
 - **Aba Numeração** (Ctrl + 5): faz o PJe-Calc reservar 1 número por vez, para a numeração dos cálculos não pular, e muda o número dos cálculos, um por um ou todos em sequência. Guarda antes uma cópia do banco e permite desfazer. Veja [[Numeração dos cálculos]].

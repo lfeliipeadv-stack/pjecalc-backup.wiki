@@ -54,6 +54,8 @@ Ao clicar em **Concluir ✓**, aparece um lembrete:
 
 Salve o que estiver editando no PJe-Calc e clique em **Já salvei, fazer backup**. Se o PJe-Calc estiver aberto, o programa o fecha com segurança e o reabre no final.
 
+Antes de começar, o programa também confere se há **espaço livre** na pasta de destino, inclusive em pendrive e pasta de rede. Se faltar espaço, ele avisa antes de começar e diz quanto é preciso. A conta é feita com folga (o tamanho do banco, mais 200 KB por cálculo), então o backup costuma ocupar menos do que o estimado, principalmente no backup rápido.
+
 ## Etapa 4: Backup
 
 <img src="https://raw.githubusercontent.com/wiki/lfeliipeadv-stack/pjecalc-backup/images/backup-4-andamento.png" alt="Backup em andamento" width="760">

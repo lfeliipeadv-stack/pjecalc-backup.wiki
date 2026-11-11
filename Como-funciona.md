@@ -55,6 +55,22 @@ Detalhes de uso: [[Numeração dos cálculos]].
 
 O `.zip` do backup é conferido, o PJe-Calc é fechado, uma cópia de segurança do banco atual é guardada e o arquivo é trocado. Depois, o novo banco é aberto e a quantidade de cálculos é conferida.
 
+## Versão recém-instalada do PJe-Calc
+
+O instalador do TRT8 deixa na pasta um banco vazio e o arquivo `persistence.xml.tmp`. Na primeira abertura, o PJe-Calc só renomeia esse arquivo para `persistence.xml`, com o mesmo conteúdo (conferido na 2.16.0, comparando a pasta antes e depois). Quando encontra exatamente esse estado, o programa faz esse mesmo passo antes de importar. Em qualquer outro estado, ele não mexe na pasta e pede para abrir a versão uma vez pelo atalho oficial.
+
+## Aviso de versão nova do PJe-Calc
+
+Ao abrir, o programa lê a página de instalação do PJe-Calc no site do TRT da 8ª Região e procura o número da versão, o link do instalador e o código MD5 publicado. O download vem só desse endereço oficial e é conferido pelo MD5 antes de ser oferecido para abrir. Se a página mudar de formato e esses dados não forem encontrados, o aviso não aparece. O MD5 é o código que o TRT8 publica; ele confirma que o arquivo chegou inteiro, igual ao da página.
+
+## Espaço em disco
+
+Antes do backup, o programa estima o espaço necessário e compara com o espaço livre do destino (funciona também com pendrive e pasta de rede). A conta é folgada de propósito: o tamanho de cada banco, mais 200 KB por cálculo a exportar em `.PJC` (um `.PJC` costuma ter dezenas de KB), mais 20 MB de margem. No backup rápido, o uso real costuma ser bem menor.
+
+## Relatar um problema
+
+O texto técnico é montado no computador. Antes de mostrar, o programa troca por marcadores os nomes das partes e os números de processo que ele lê do banco, além de qualquer CPF, CNPJ ou número de processo no formato do CNJ, a pasta do usuário do Windows e o nome do usuário. Nada é enviado pelo programa: ele só abre o e-mail ou a página do GitHub com o texto, e a pessoa confere antes de mandar.
+
 ## Código-fonte
 
 C# com WPF, compilado com o compilador que já vem no .NET Framework 4.8 do Windows (`app\compilar.ps1`). Sem bibliotecas externas: o leitor do banco, o QR Code PIX, a planilha `.xlsx` e o GIF do README foram escritos no próprio projeto.

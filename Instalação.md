@@ -4,7 +4,7 @@
 
 - Windows 10 ou 11. O programa usa o .NET Framework 4.8, que já vem no Windows.
 - **Microsoft Edge** ou **Google Chrome** instalado. Eles são usados de forma invisível para exportar e importar os arquivos `.PJC`.
-- Pelo menos uma versão do **PJe-Calc Cidadão** instalada (testado na 2.14.0 e na 2.16.0).
+- Pelo menos uma versão do **PJe-Calc Cidadão** instalada (testado na 2.13.0, na 2.14.0 e na 2.16.0).
 
 ## Download
 
@@ -52,6 +52,19 @@ Ao abrir, o programa verifica no GitHub se há uma versão nova. Ele só consult
 - **O que mudou**: abre a página da versão nova.
 
 No cartão **⚙ → Atualizações** dá para desligar a verificação automática ou clicar em **Verificar agora**. Pelo CMD: `PJeCalcBackup-Console.exe --atualizar`.
+
+## Versão nova do PJe-Calc
+
+O programa também avisa quando o TRT da 8ª Região publica uma versão nova do **PJe-Calc**. A faixa aparece no topo:
+
+<img src="https://raw.githubusercontent.com/wiki/lfeliipeadv-stack/pjecalc-backup/images/aviso-pjecalc-novo.png" alt="Faixa avisando que saiu uma versão nova do PJe-Calc" width="760">
+
+- **Baixar e instalar**: baixa o instalador oficial **direto do site do TRT8**, confere o código **MD5** que o próprio TRT8 publica na página e só então oferece abri-lo. Se o código não conferir, o arquivo é descartado.
+- **Ver no site do TRT8**: abre a página oficial de instalação.
+
+Depois de instalar a versão nova, abra o PJe-Calc Backup: a faixa **Levar os cálculos** oferece trazer os cálculos da versão anterior. Veja [[Migrar entre versões]].
+
+> O aviso lê a página de instalação do site do TRT8. Se o site mudar de formato, o aviso simplesmente não aparece; nada mais é afetado. Dá para desligar em **⚙ → Atualizações**.
 
 ## Desinstalar
 

@@ -12,7 +12,7 @@ No app do banco: **Pix → Pagar com chave** (cole a chave) ou leia o QR Code. O
 
 ## No programa
 
-A chave e o QR Code também ficam em **⚙ → Apoie este projeto**, ou no link **❤ Apoiar** do rodapé:
+A chave e o QR Code também ficam no programa: clique em **❤ Apoiar** no rodapé (ou em **Sobre**) e vá até o fim da aba:
 
 <img src="https://raw.githubusercontent.com/wiki/lfeliipeadv-stack/pjecalc-backup/images/config-apoie.png" alt="Cartão Apoie este projeto no programa" width="760">
 
@@ -25,4 +25,4 @@ Na [[Versão para o CMD]], o mesmo fica em **Configurações → Sobre e apoie e
 
 - ⭐ Dê uma **estrela** no [repositório](https://github.com/lfeliipeadv-stack/pjecalc-backup). Isso ajuda outras pessoas a encontrá-lo.
 - Indique o programa a colegas que usam o PJe-Calc.
-- Relate problemas ou sugestões nas [issues](https://github.com/lfeliipeadv-stack/pjecalc-backup/issues), **sem dados de clientes**.
+- Relate problemas ou sugestões pelo link **Relatar um problema** do rodapé do programa, pelo e-mail **pjecalcbkp@gmail.com** ou nas [issues](https://github.com/lfeliipeadv-stack/pjecalc-backup/issues), **sem dados de clientes**.

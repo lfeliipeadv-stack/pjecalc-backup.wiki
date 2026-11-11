@@ -15,6 +15,8 @@ Exemplo com o tema **Escuro** e a paleta **Esmeralda**:
 
 <img src="https://raw.githubusercontent.com/wiki/lfeliipeadv-stack/pjecalc-backup/images/tema-escuro.png" alt="Tema escuro com a paleta Esmeralda" width="760">
 
+O logo do cabeçalho se ajusta à cor escolhida: num cabeçalho escuro, o cofre aparece na versão de fundo branco; num cabeçalho claro, na versão azul-marinho.
+
 ## Avisos ao terminar
 
 <img src="https://raw.githubusercontent.com/wiki/lfeliipeadv-stack/pjecalc-backup/images/config-avisos.png" alt="Cartão Avisos ao terminar" width="760">
@@ -48,6 +50,7 @@ Dias, horário e limpeza automática. Explicado em detalhes em [[Backup automát
 <img src="https://raw.githubusercontent.com/wiki/lfeliipeadv-stack/pjecalc-backup/images/config-atualizacoes.png" alt="Cartão Atualizações" width="760">
 
 - **Verificar se há versão nova ao abrir**: só consulta a página do projeto no GitHub; nenhum dado seu é enviado.
+- **Avisar quando sair versão nova do PJe-Calc**: ao abrir, consulta a página de instalação do PJe-Calc no site do TRT da 8ª Região. Se houver versão mais nova que as instaladas, aparece a faixa com **Baixar e instalar** (veja [Primeiros passos → Os avisos do topo](Primeiros-passos#os-avisos-do-topo)).
 - **Verificar agora**: faz a consulta na hora.
 - **Instalar neste computador** (quando o programa roda da pasta de Downloads) ou **Desinstalar…** (quando já está instalado). Veja [[Instalação]].
 
@@ -64,14 +67,17 @@ Dias, horário e limpeza automática. Explicado em detalhes em [[Backup automát
 | Ctrl + , | Configurações |
 | F1 | Ajuda (a seção "Como usar" da página do projeto) |
 
-## Sobre
+## Sobre, licença e apoio
 
-<img src="https://raw.githubusercontent.com/wiki/lfeliipeadv-stack/pjecalc-backup/images/config-sobre.png" alt="Cartão Sobre" width="760">
+Desde a versão 1.5.0, essas informações saíram das Configurações e ficam numa aba própria, que aparece ao clicar em **Sobre** ou em **❤ Apoiar** no rodapé:
 
-A história do projeto, o aviso de que ele é independente e não oficial, e a **Licença MIT**: o programa é software livre e pode ser usado, copiado, modificado e compartilhado, mantendo o aviso de autoria. **Ler a licença** abre o texto completo no GitHub. O link **Sobre** do rodapé leva direto a este cartão.
+<img src="https://raw.githubusercontent.com/wiki/lfeliipeadv-stack/pjecalc-backup/images/sobre-tela.png" alt="Aba Sobre aberta pelo rodapé" width="760">
 
-## Apoie este projeto
+- **Sobre o PJe-Calc Backup**: a dificuldade que o programa resolve, o que ele faz e o aviso de que é um projeto independente e não oficial. O PJe-Calc é desenvolvido pelo TRT da 8ª Região e adotado pelo CSJT.
+- **Licença MIT**: o programa é software livre e pode ser usado, copiado, modificado e compartilhado, mantendo o aviso de autoria. **Ler a licença** abre o texto completo no GitHub.
 
-<img src="https://raw.githubusercontent.com/wiki/lfeliipeadv-stack/pjecalc-backup/images/config-apoie.png" alt="Cartão Apoie este projeto" width="760">
+  <img src="https://raw.githubusercontent.com/wiki/lfeliipeadv-stack/pjecalc-backup/images/config-sobre.png" alt="Cartão Licença MIT" width="760">
 
-A chave PIX, o QR Code e os botões **Copiar chave PIX** e **Copiar "Pix Copia e Cola"**. O link **Apoiar** do rodapé leva direto a este cartão. Veja [[Apoie o projeto]].
+- **Apoie este projeto**: a chave PIX, o QR Code e os botões **Copiar chave PIX** e **Copiar "Pix Copia e Cola"**. Veja [[Apoie o projeto]].
+
+  <img src="https://raw.githubusercontent.com/wiki/lfeliipeadv-stack/pjecalc-backup/images/config-apoie.png" alt="Cartão Apoie este projeto" width="760">

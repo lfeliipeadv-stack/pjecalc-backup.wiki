@@ -6,7 +6,9 @@ Programa gratuito para Windows que faz **backup, restauração e migração dos 
 
 > O **PJe-Calc** é desenvolvido pelo **TRT da 8ª Região** e adotado pelo CSJT em toda a Justiça do Trabalho. Este é um projeto **independente e não oficial**: não tem vínculo com o TRT da 8ª Região, com o CSJT ou com a equipe do PJe-Calc. Tudo roda só no seu computador.
 
-> As imagens deste Wiki foram feitas com **dados fictícios**: nomes, empresas e processos inventados, em duas instalações de teste do PJe-Calc.
+> As imagens deste Wiki foram feitas na versão **1.5.1** com **dados fictícios**: nomes, empresas e processos inventados, em duas instalações de teste do PJe-Calc.
+
+**Novidades da 1.5:** aviso quando o TRT da 8ª Região publica uma versão nova do PJe-Calc, com download conferido; migração para a versão nova sem precisar abri-la antes; conferência de espaço em disco; **Relatar um problema** no rodapé; e o logo novo, o cofre. Veja o [[Histórico de versões]].
 
 ## Por onde começar
 
